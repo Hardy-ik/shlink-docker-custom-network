@@ -104,4 +104,4 @@ ed791f9acd0f   glynac-devops-infrastructure-security_redis-net   bridge    local
 - `README.md` — Project overview, embedded architecture diagram, technical findings, and cleanup verification.
 - `run_commands.md` — Complete end-to-end Docker setup, smoke test, failure test, and cleanup commands.
 - `testing.md` — Verification logs and outputs for network isolation, DNS resolution, smoke tests (S1–S4), and database outage recovery.
-- `diagram.jpg` & `Architecture.md` — Hand-drawn and Mermaid service topology diagrams.
+- `Architecture.jpg` & `Architecture.md` — Hand-drawn and Mermaid service topology diagrams.
