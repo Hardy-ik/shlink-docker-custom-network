@@ -17,7 +17,6 @@ This project deploys a multi-container Shlink URL-shortening stack using plain D
 
 ![Shlink Docker Custom Network Architecture](./DEVOPS-6-Shlink-Docker/Architecture.jpg)
 
-*(Note: Ensure the rotated hand-drawn diagram file in the repository root matches `./diagram.jpg` or update the extension accordingly.)*
 
 ## Network & Port Configuration
 
@@ -103,6 +102,6 @@ ed791f9acd0f   glynac-devops-infrastructure-security_redis-net   bridge    local
 ## Deliverables in This Repository
 
 - `README.md` — Project overview, embedded architecture diagram, technical findings, and cleanup verification.
-- `run-commands.md` — Complete end-to-end Docker setup, smoke test, failure test, and cleanup commands.
+- `run_commands.md` — Complete end-to-end Docker setup, smoke test, failure test, and cleanup commands.
 - `testing.md` — Verification logs and outputs for network isolation, DNS resolution, smoke tests (S1–S4), and database outage recovery.
 - `diagram.jpg` & `Architecture.md` — Hand-drawn and Mermaid service topology diagrams.
